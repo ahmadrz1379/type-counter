@@ -1,0 +1,1 @@
+count words you typed 

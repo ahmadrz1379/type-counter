@@ -1,0 +1,23 @@
+{
+  "name": "word-counter",
+  "displayName": "Word Counter",
+  "description": "Count words you typed",
+  "version": "0.0.1",
+  "publisher": "ahmadreza",
+  "engines": {
+     "vscode": ">=1.104.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["*"],
+  "main": "./out/extension.js",
+  "scripts": {
+    "compile": "tsc -p .",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "22.x",
+    "@types/vscode": ">=1.104.0"
+  }
+ 
+}
